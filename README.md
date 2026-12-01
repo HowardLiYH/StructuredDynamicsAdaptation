@@ -37,7 +37,8 @@ The lifecycle governs methodology; coordination README governs resources; the Op
 implementation is a roadmap; PROMPT_C authorizes C0–C2 only. All four supplied files
 were read fully before work and are preserved in `inputs/`. The separately mentioned
 roadmap PDF was not supplied. User explicitly authorized this **public** GitHub
-repository on 2026-12-01. Public release: HowardLiYH/StructuredDynamicsAdaptation.
+repository on 2026-12-01. Public release: [HowardLiYH/StructuredDynamicsAdaptation](https://github.com/HowardLiYH/StructuredDynamicsAdaptation).
+Publication and remote verification: [receipt](provenance/publication.json).
 
 Limitations: four development families, easy near-upright known-form physics,
 published-reference adapters rather than full reproductions, incomplete access to

@@ -90,3 +90,11 @@ The public package preserves all attempts and numerical artifacts. It omits loca
 dependencies/caches and Git metadata; machine-specific paths in logs are redacted
 with a hash-based transformation record. Local originals remain intact. Frozen
 source snapshots and an explicit provenance limitation accompany the release.
+
+## Public publication verified; scientific work stopped
+The authorized public repository was created. The first upload returned HTTP 400
+and left no remote refs; a buffered HTTP/1.1 retry succeeded. Remote release commit
+`0da1ef864300c0e0c5a5750cba41d4578ab909b4` exactly matched the complete local package;
+PUBLIC visibility and default branch were checked. The publication receipt records
+this event; a final documentation commit records completion. No scientific code,
+conditions or outcomes changed during publication. C3/C4 remain unexecuted.

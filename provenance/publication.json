@@ -1,0 +1,22 @@
+{
+  "repository": "https://github.com/HowardLiYH/StructuredDynamicsAdaptation",
+  "visibility": "PUBLIC",
+  "branch": "codex/c0-c2-feasibility",
+  "initial_verified_release_commit": "0da1ef864300c0e0c5a5750cba41d4578ab909b4",
+  "verified_at_utc": "2026-12-01T19:20:41.683010+00:00",
+  "attempts": [
+    {
+      "status": "failed",
+      "action": "initial GitHub CLI create-and-push",
+      "finding": "Repository created public; HTTP 400 interrupted push; empty remote refs verified."
+    },
+    {
+      "status": "success",
+      "action": "buffered HTTP/1.1 git push",
+      "finding": "Remote commit exactly matched local release; PUBLIC visibility and default branch verified."
+    }
+  ],
+  "scientific_status": "STOPPED_FOR_SCIENTIFIC_REVIEW",
+  "c3_c4_executed": false,
+  "note": "The final documentation commit records this observed publication. Obtain its exact ID from Git HEAD; an artifact cannot embed its own Git commit hash."
+}
