@@ -1,0 +1,17 @@
+{
+  "manifest_verified_files": 227,
+  "numeric_binary_artifacts_unchanged": 87,
+  "credential_pattern_flags": [],
+  "broken_primary_document_links": [],
+  "packaging_attempts": [
+    {
+      "status": "failed",
+      "finding": "First file-comparison check resolved the source sibling from an unresolved relative dot path and raised FileNotFoundError. No scientific data changed; no remote publication had occurred."
+    },
+    {
+      "status": "passed",
+      "finding": "Resolved source and destination absolutely; all artifact comparisons and primary document links passed."
+    }
+  ],
+  "cpu_accounting": "routine packaging allowance; no scientific runs"
+}

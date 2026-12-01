@@ -19,6 +19,7 @@
     "protocols/C2_development.md": "898de516721795587fb03da2d38bf2dc0d4ff7d75c4738498804bee5c7ec9e00",
     "protocols/Pendulum_adapter.md": "56045338825aad2c62ec2ebe1d72896e4fd6815aa68fa8b920f34f354ed58c46",
     "provenance/README.md": "d0cccd8180d30027d130a923059a9a5758a293709f34dfc28546072cfc1196b8",
+    "provenance/package_audit.json": "4ed1e4eecd2b5d690024c82545e3f49cb541ae18167afebd40197ef2d8a426fa",
     "provenance/public_transformations.json": "dd5089337ebe3cdb24aec46f01e0c6df8bb94167a4e51d608c632308741741fe",
     "provenance/source_audit.json": "fc5e5c6a1fd4c3ebeb5f4b39ca93b77c3775e19438992944fe88cc630461af58",
     "provenance/source_versions/10d921e/configs/development.json": "130947c1e9a7cecb785b2ccfacf6a2daafbbc01b906df5551987e805be6d21ad",
