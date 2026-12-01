@@ -1,0 +1,8 @@
+WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))': /simple/gymnasium/
+Collecting gymnasium==1.2.2
+  Downloading gymnasium-1.2.2-py3-none-any.whl (952 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 952.1/952.1 kB 971.4 kB/s eta 0:00:00
+Collecting farama-notifications==0.0.4
+  Downloading Farama_Notifications-0.0.4-py3-none-any.whl (2.5 kB)
+Installing collected packages: farama-notifications, gymnasium
+Successfully installed farama-notifications-0.0.4 gymnasium-1.2.2

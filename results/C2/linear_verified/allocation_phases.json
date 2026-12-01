@@ -1,0 +1,147 @@
+[
+  {
+    "phase": "310101_50_source",
+    "current_bytes": 1048102,
+    "peak_bytes": 2675439
+  },
+  {
+    "phase": "310101_50_target",
+    "current_bytes": 2891894,
+    "peak_bytes": 3076663
+  },
+  {
+    "phase": "310101_100_source",
+    "current_bytes": 2896698,
+    "peak_bytes": 6146484
+  },
+  {
+    "phase": "310101_100_target",
+    "current_bytes": 4340596,
+    "peak_bytes": 6146484
+  },
+  {
+    "phase": "310101_200_source",
+    "current_bytes": 4345074,
+    "peak_bytes": 10839720
+  },
+  {
+    "phase": "310101_200_target",
+    "current_bytes": 5999538,
+    "peak_bytes": 10839720
+  },
+  {
+    "phase": "310102_50_source",
+    "current_bytes": 6175078,
+    "peak_bytes": 10839720
+  },
+  {
+    "phase": "310102_50_target",
+    "current_bytes": 7570071,
+    "peak_bytes": 10839720
+  },
+  {
+    "phase": "310102_100_source",
+    "current_bytes": 7574963,
+    "peak_bytes": 10839720
+  },
+  {
+    "phase": "310102_100_target",
+    "current_bytes": 9231059,
+    "peak_bytes": 10839720
+  },
+  {
+    "phase": "310102_200_source",
+    "current_bytes": 9236094,
+    "peak_bytes": 15730740
+  },
+  {
+    "phase": "310102_200_target",
+    "current_bytes": 10641243,
+    "peak_bytes": 15730740
+  },
+  {
+    "phase": "310103_50_source",
+    "current_bytes": 10817933,
+    "peak_bytes": 15730740
+  },
+  {
+    "phase": "310103_50_target",
+    "current_bytes": 12331480,
+    "peak_bytes": 15730740
+  },
+  {
+    "phase": "310103_100_source",
+    "current_bytes": 12313311,
+    "peak_bytes": 15730740
+  },
+  {
+    "phase": "310103_100_target",
+    "current_bytes": 13897685,
+    "peak_bytes": 15730740
+  },
+  {
+    "phase": "310103_200_source",
+    "current_bytes": 13902609,
+    "peak_bytes": 20397298
+  },
+  {
+    "phase": "310103_200_target",
+    "current_bytes": 15558717,
+    "peak_bytes": 20397298
+  },
+  {
+    "phase": "310104_50_source",
+    "current_bytes": 15733332,
+    "peak_bytes": 20397298
+  },
+  {
+    "phase": "310104_50_target",
+    "current_bytes": 17151007,
+    "peak_bytes": 20397298
+  },
+  {
+    "phase": "310104_100_source",
+    "current_bytes": 17155902,
+    "peak_bytes": 20405742
+  },
+  {
+    "phase": "310104_100_target",
+    "current_bytes": 18813843,
+    "peak_bytes": 20405742
+  },
+  {
+    "phase": "310104_200_source",
+    "current_bytes": 18818906,
+    "peak_bytes": 25313546
+  },
+  {
+    "phase": "310104_200_target",
+    "current_bytes": 20199235,
+    "peak_bytes": 25313546
+  },
+  {
+    "phase": "raw.csv",
+    "current_bytes": 20333750,
+    "peak_bytes": 25313546
+  },
+  {
+    "phase": "source.csv",
+    "current_bytes": 20336482,
+    "peak_bytes": 25313546
+  },
+  {
+    "phase": "memory.csv",
+    "current_bytes": 20339667,
+    "peak_bytes": 25313546
+  },
+  {
+    "phase": "evaluation_models_serialized",
+    "current_bytes": 20580459,
+    "peak_bytes": 27552438
+  },
+  {
+    "phase": "tapes_serialized",
+    "current_bytes": 20571386,
+    "peak_bytes": 27552438
+  }
+]

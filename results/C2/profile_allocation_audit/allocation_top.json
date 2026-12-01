@@ -1,0 +1,22 @@
+[
+  "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/numpy/lib/_twodim_base_impl.py:247: size=22.0 MiB, count=25279, average=912 B",
+  "<USER_HOME>/Documents/ChatGPT/Research/StructuredDynamicsAdaptation/src/sda/runner.py:103: size=576 KiB, count=2497, average=236 B",
+  "<frozen importlib._bootstrap>:241: size=567 KiB, count=2334, average=249 B",
+  "<USER_HOME>/Documents/ChatGPT/Research/StructuredDynamicsAdaptation/src/sda/runner.py:96: size=372 KiB, count=2865, average=133 B",
+  "<frozen importlib._bootstrap_external>:729: size=308 KiB, count=2395, average=132 B",
+  "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/numpy/lib/_twodim_base_impl.py:323: size=247 KiB, count=96, average=2632 B",
+  "<USER_HOME>/Documents/ChatGPT/Research/StructuredDynamicsAdaptation/src/sda/systems.py:31: size=160 KiB, count=97, average=1694 B",
+  "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/csv.py:154: size=128 KiB, count=1, average=128 KiB",
+  "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/numpy/lib/_shape_base_impl.py:600: size=62.0 KiB, count=1133, average=56 B",
+  "<USER_HOME>/Documents/ChatGPT/Research/StructuredDynamicsAdaptation/src/sda/runner.py:104: size=58.5 KiB, count=2496, average=24 B",
+  "<USER_HOME>/Documents/ChatGPT/Research/StructuredDynamicsAdaptation/src/sda/memory.py:24: size=47.0 KiB, count=1223, average=39 B",
+  "<USER_HOME>/Documents/ChatGPT/Research/StructuredDynamicsAdaptation/src/sda/memory.py:12: size=46.8 KiB, count=979, average=49 B",
+  "<USER_HOME>/Documents/ChatGPT/Research/StructuredDynamicsAdaptation/src/sda/lqr.py:16: size=31.5 KiB, count=1344, average=24 B",
+  "<USER_HOME>/Documents/ChatGPT/Research/StructuredDynamicsAdaptation/src/sda/runner.py:105: size=29.2 KiB, count=1248, average=24 B",
+  "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/numpy/_core/numeric.py:1868: size=29.0 KiB, count=531, average=56 B",
+  "<USER_HOME>/Documents/ChatGPT/Research/StructuredDynamicsAdaptation/src/sda/runner.py:113: size=28.5 KiB, count=209, average=139 B",
+  "<USER_HOME>/Documents/ChatGPT/Research/StructuredDynamicsAdaptation/src/sda/memory.py:16: size=25.5 KiB, count=695, average=38 B",
+  "/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/site-packages/numpy/_core/fromnumeric.py:1870: size=25.4 KiB, count=472, average=55 B",
+  "<USER_HOME>/Documents/ChatGPT/Research/StructuredDynamicsAdaptation/src/sda/lqr.py:8: size=23.7 KiB, count=757, average=32 B",
+  "<USER_HOME>/Documents/ChatGPT/Research/StructuredDynamicsAdaptation/src/sda/lqr.py:10: size=18.2 KiB, count=20, average=931 B"
+]

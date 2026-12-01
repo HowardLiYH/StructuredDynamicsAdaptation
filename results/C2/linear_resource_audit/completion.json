@@ -1,0 +1,8 @@
+{
+  "rows": 14976,
+  "cpu_seconds": 74.248811,
+  "max_relative_bellman_residual": 1.979585122303552e-15,
+  "tracemalloc_peak_bytes": 310495100,
+  "all_outcomes_retained": true,
+  "failures": 0
+}

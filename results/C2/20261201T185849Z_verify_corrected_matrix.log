@@ -1,0 +1,5 @@
+completed suite 310101
+completed suite 310102
+completed suite 310103
+completed suite 310104
+{"rows": 14976, "cpu_seconds": 72.447872, "max_relative_bellman_residual": 1.979585122303552e-15, "tracemalloc_peak_bytes": 27552438, "all_outcomes_retained": true, "failures": 0}

@@ -1,0 +1,16 @@
+{
+  "primary_linear_recorded_source_hashes_match_10d921e": {
+    "src/sda/runner.py": true,
+    "src/sda/systems.py": true,
+    "src/sda/memory.py": true,
+    "src/sda/lqr.py": true,
+    "src/sda/__init__.py": true,
+    "src/sda/numeric.py": true,
+    "src/sda/identification.py": true,
+    "src/sda/physical.py": true
+  },
+  "frozen_config_matches": true,
+  "frozen_protocol_matches": true,
+  "physical_source_limitation": "Adapter frozen in e59fc03; physical run saved upstream simulator/config hashes, not its adapter source hash. Final adapter differs by allocation instrumentation and safe output-path controls only. No independently timestamped exact execution source claim.",
+  "diagnostic_limit": "Intermediate uncommitted resource-audit runner revisions were not all snapshotted; their outputs, commands, source hashes where recorded, and charges are preserved."
+}

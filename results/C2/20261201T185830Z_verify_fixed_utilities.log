@@ -1,0 +1,15 @@
+test_causality_split_and_inventory (test_numerics.NumericalTests.test_causality_split_and_inventory) ... ok
+test_changed_span_stats_counterexample (test_numerics.NumericalTests.test_changed_span_stats_counterexample) ... ok
+test_coeff_stats_batch_rls_error_identity (test_numerics.NumericalTests.test_coeff_stats_batch_rls_error_identity) ... ok
+test_exact_fit_and_singular_design (test_numerics.NumericalTests.test_exact_fit_and_singular_design) ... ok
+test_full_stats_batch_rls_and_checkpoint (test_numerics.NumericalTests.test_full_stats_batch_rls_and_checkpoint) ... ok
+test_identity_allocation_regression (test_numerics.NumericalTests.test_identity_allocation_regression) ... ok
+test_lqr_hand_cost_bellman (test_numerics.NumericalTests.test_lqr_hand_cost_bellman) ... ok
+test_pca_and_joint_objective (test_numerics.NumericalTests.test_pca_and_joint_objective) ... ok
+test_transport_rotation_shift_and_bound (test_numerics.NumericalTests.test_transport_rotation_shift_and_bound) ... ok
+test_vectorization (test_numerics.NumericalTests.test_vectorization) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.053s
+
+OK

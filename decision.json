@@ -1,0 +1,130 @@
+{
+  "project": "C",
+  "stage": "C0-C2",
+  "status": "COMPLETE",
+  "hypothesis_status": "MIXED",
+  "current_question": "Does a material frozen-basis control limitation survive strong source-aware and physics baselines?",
+  "closest_prior_art": [
+    {
+      "source": "Lee et al. L4DC 2024",
+      "exact_overlap": "misspecified fixed-basis identification and adaptive LQR",
+      "remaining_gap": "finite-memory recurring-regime transport not established"
+    },
+    {
+      "source": "Modi et al. Automatica 2024",
+      "exact_overlap": "joint learned shared LTI basis and misspecification",
+      "remaining_gap": "sequential retention under matched bytes not established"
+    },
+    {
+      "source": "ELLA ICML 2013",
+      "exact_overlap": "online basis update while retaining old coefficients",
+      "remaining_gap": "projecting stored dynamics with finite-data control guarantees unproved"
+    }
+  ],
+  "mathematics": {
+    "established": "ridge/RLS, projection transport, principal-angle geometry, Bellman performance difference",
+    "verified_derivations": "research/mathematics.md; twelve fixtures and independent cost audit",
+    "open_proof_obligation": "No new sequential control or cumulative-drift theorem proved"
+  },
+  "strongest_baseline": {
+    "method": "EmpiricalBayes full prior; scalar Physics on Pendulum",
+    "outcome": {
+      "linear_early_J": 5.8056491191863,
+      "linear_early_normalized_excess": 0.0010509371356610423,
+      "linear_return_J": 5.8024313054884615,
+      "physical_early_J": 0.1475175413851548
+    },
+    "resource_use": {
+      "full_prior_online_array_bytes": 1632,
+      "full_prior_restored_array_bytes": 2208
+    },
+    "limitations": "four development suites; easy known-form external family; descriptive results"
+  },
+  "nontrivial_problem_exists": "NO",
+  "candidate_needed": "NO",
+  "external_development_check": {
+    "status": "COMPLETE",
+    "source_and_version": "Gymnasium 1.2.2 Pendulum-v1",
+    "finding_or_blocker": "One-parameter sine-law fit and fixed baselines suffice near upright; no nonlinear optimum claim"
+  },
+  "verification": {
+    "passed": {
+      "passed": true,
+      "independent_cost_checks": 14976,
+      "max_relative_cost_reconstruction_error": 1.3444823386555884e-15,
+      "min_absolute_excess": 0.0,
+      "original_scientific_columns_identical": true,
+      "checkpoint_next_step_checks": 480,
+      "tape_exact_regeneration_checks": 56,
+      "online_ndarray_bytes": {
+        "Independent": 1440,
+        "Prior": 1632,
+        "EmpiricalBayes": 1632,
+        "Pooled": 360,
+        "BaseOnly": 192,
+        "PCA1": 448,
+        "PCA2": 736,
+        "PCA4": 1408,
+        "Joint2": 736,
+        "LeeLS2": 736,
+        "OracleBasis": 736,
+        "OraclePlant": 0,
+        "ModelBank": 1320
+      },
+      "restored_ndarray_bytes": {
+        "Independent": 1440,
+        "Prior": 2208,
+        "EmpiricalBayes": 2208,
+        "Pooled": 360,
+        "BaseOnly": 192,
+        "PCA1": 448,
+        "PCA2": 736,
+        "PCA4": 1408,
+        "Joint2": 736,
+        "LeeLS2": 736,
+        "OracleBasis": 736,
+        "OraclePlant": 0,
+        "ModelBank": 1320
+      },
+      "physical_rows": 4032,
+      "linear_traced_peak": 27552438,
+      "physical_traced_peak": 15557149,
+      "reporting_runs_executed": 0
+    },
+    "failures": [
+      "SSL dependency attempt",
+      "NumPy eye allocation persistence, repaired with exact output parity",
+      "restored view-sharing byte expectation corrected; numerical parity passes",
+      "optional cloudpickle metadata absent; report now records null without changing experiments"
+    ],
+    "artifacts": "results/C2/verification.json and all attempt logs"
+  },
+  "resources": {
+    "cpu_charged": 438.076138,
+    "cap": 1800,
+    "peak_rss": 175063040,
+    "memory_accounting": "online arrays, reachable heap, restored arrays, serialized banks, source/scratch and process RSS separately"
+  },
+  "claims_supported": [
+    "Finite-source structure improves early cost over independent identification in these fixtures",
+    "Classical fixed banks preserve acquired costs at exact regime returns",
+    "Simple full priors and physics leave no material C3 gap under the frozen threshold"
+  ],
+  "claims_not_supported": [
+    "novelty",
+    "population superiority",
+    "need for streaming basis refresh",
+    "global nonlinear stability",
+    "compression from low rank alone"
+  ],
+  "recommendation": "STOP",
+  "next_single_hypothesis_and_gate": "NONE authorized; scientific review only. Reopening needs an application-grounded new question and separate prospective approval.",
+  "source_and_reproduction_paths": [
+    "REPRODUCE.md",
+    "configs/development.json",
+    "results/C2/linear_verified",
+    "results/C2/physical"
+  ],
+  "reporting_runs_executed": 0,
+  "qualification": "COMPLETE bounded feasibility with explicit literature/reproduction limitations; NO refers only to material gap in this tested contract"
+}

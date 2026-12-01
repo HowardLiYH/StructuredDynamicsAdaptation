@@ -1,0 +1,12 @@
+{
+  "charged_cpu": 127.687319,
+  "profile_cpu": 6.47549,
+  "linear_projection": 310.82352,
+  "external_projection": 100,
+  "projected_remaining": 410.82352,
+  "reserve": 300,
+  "gate_value": 1249.334359,
+  "cap": 1800,
+  "pass": true,
+  "basis": "12 suite-budget cells; 4x profile to cover source budget 200 vs 50 and overhead; physical allowance 100; reporting reserve 300"
+}

@@ -1,0 +1,6 @@
+{
+  "source_fit_peak_bytes": 9912071,
+  "serialization_peak_bytes": 4096754,
+  "serialization_array_payload_bytes": 2875392,
+  "conclusion": "Measured stages only; original global peak remains recorded. No retrospective resource pass inferred."
+}

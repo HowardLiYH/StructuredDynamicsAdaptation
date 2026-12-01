@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "<USER_HOME>/Documents/ChatGPT/Research/StructuredDynamicsAdaptation/scripts/verify_results.py", line 38, in <module>
+    assert inventory(bank)['ndarray_bytes']==expected_bytes[name],(name,inventory(bank))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('Prior', {'ndarray_bytes': 2208, 'reachable_heap_bytes': 4521, 'checkpoint_bytes': 2854})

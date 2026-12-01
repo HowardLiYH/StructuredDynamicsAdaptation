@@ -1,0 +1,10 @@
+{
+  "rows_compared": 14976,
+  "scientific_columns_exact_match": true,
+  "ignored_columns": [
+    "reachable_heap_bytes",
+    "checkpoint_bytes"
+  ],
+  "corrected_peak_bytes": 27552438,
+  "scratch_pass": true
+}

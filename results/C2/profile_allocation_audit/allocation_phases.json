@@ -1,0 +1,37 @@
+[
+  {
+    "phase": "310101_50_source",
+    "current_bytes": 1887130,
+    "peak_bytes": 3514409
+  },
+  {
+    "phase": "310101_50_target",
+    "current_bytes": 25942545,
+    "peak_bytes": 26034444
+  },
+  {
+    "phase": "raw.csv",
+    "current_bytes": 26077164,
+    "peak_bytes": 26101030
+  },
+  {
+    "phase": "source.csv",
+    "current_bytes": 26080248,
+    "peak_bytes": 26086225
+  },
+  {
+    "phase": "memory.csv",
+    "current_bytes": 26083249,
+    "peak_bytes": 26100903
+  },
+  {
+    "phase": "evaluation_models_serialized",
+    "current_bytes": 26240993,
+    "peak_bytes": 27055438
+  },
+  {
+    "phase": "tapes_serialized",
+    "current_bytes": 26243847,
+    "peak_bytes": 26569938
+  }
+]

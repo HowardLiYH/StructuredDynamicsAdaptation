@@ -1,0 +1,20 @@
+{
+  "config_sha256": "130947c1e9a7cecb785b2ccfacf6a2daafbbc01b906df5551987e805be6d21ad",
+  "protocol_sha256": "898de516721795587fb03da2d38bf2dc0d4ff7d75c4738498804bee5c7ec9e00",
+  "mode": "development",
+  "seeds": [
+    310101,
+    310102,
+    310103,
+    310104
+  ],
+  "threadpools": [],
+  "sources": {
+    "src/sda/runner.py": "9632a6f458b07c1ad4ece11fe98a9c9f644d49ae1f47de9bacf3f0439ac12887",
+    "src/sda/systems.py": "1a7dc43283fe200decacfe4ff7fd5123755dad8ffdb1832aaaa51215d294a223",
+    "src/sda/memory.py": "978fd3ddda05d4b118e256105a272b0b868df4597496b689405bbbe54c9756bf",
+    "src/sda/lqr.py": "2eda568ee1fdf50efd0115b5b311971598120f1ee22b156a810f3c82f719c63d",
+    "src/sda/__init__.py": "618c910fd779e0b94c5cc327be425952abc6d47f7356c0e7055bb69cdc74416f",
+    "src/sda/identification.py": "6f619da04236059e80d3ff220382e8b6856fbce434e17aaeb414d0e2cee7a8a4"
+  }
+}

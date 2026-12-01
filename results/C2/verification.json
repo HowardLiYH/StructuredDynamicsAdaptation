@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "independent_cost_checks": 14976,
+  "max_relative_cost_reconstruction_error": 1.3444823386555884e-15,
+  "min_absolute_excess": 0.0,
+  "original_scientific_columns_identical": true,
+  "checkpoint_next_step_checks": 480,
+  "tape_exact_regeneration_checks": 56,
+  "online_ndarray_bytes": {
+    "Independent": 1440,
+    "Prior": 1632,
+    "EmpiricalBayes": 1632,
+    "Pooled": 360,
+    "BaseOnly": 192,
+    "PCA1": 448,
+    "PCA2": 736,
+    "PCA4": 1408,
+    "Joint2": 736,
+    "LeeLS2": 736,
+    "OracleBasis": 736,
+    "OraclePlant": 0,
+    "ModelBank": 1320
+  },
+  "restored_ndarray_bytes": {
+    "Independent": 1440,
+    "Prior": 2208,
+    "EmpiricalBayes": 2208,
+    "Pooled": 360,
+    "BaseOnly": 192,
+    "PCA1": 448,
+    "PCA2": 736,
+    "PCA4": 1408,
+    "Joint2": 736,
+    "LeeLS2": 736,
+    "OracleBasis": 736,
+    "OraclePlant": 0,
+    "ModelBank": 1320
+  },
+  "physical_rows": 4032,
+  "linear_traced_peak": 27552438,
+  "physical_traced_peak": 15557149,
+  "reporting_runs_executed": 0
+}

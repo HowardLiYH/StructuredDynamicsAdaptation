@@ -1,0 +1,854 @@
+[
+  {
+    "suite": 310101,
+    "budget": 50,
+    "arms": {
+      "Independent": {
+        "updates": 0.05332999999999172,
+        "evaluation": 0.3549100000000008,
+        "solves": 96
+      },
+      "ModelBank": {
+        "updates": 0.05142600000000269,
+        "evaluation": 0.3530990000000021,
+        "solves": 96
+      },
+      "Prior": {
+        "updates": 0.05057699999999776,
+        "evaluation": 0.35936000000000007,
+        "solves": 96
+      },
+      "EmpiricalBayes": {
+        "updates": 0.04996400000000034,
+        "evaluation": 0.3566169999999999,
+        "solves": 96
+      },
+      "Pooled": {
+        "updates": 0.05044899999999375,
+        "evaluation": 0.35528400000000043,
+        "solves": 96
+      },
+      "BaseOnly": {
+        "updates": 0.0019510000000063643,
+        "evaluation": 0.35163699999999887,
+        "solves": 96
+      },
+      "PCA1": {
+        "updates": 0.11541199999999613,
+        "evaluation": 0.3741279999999986,
+        "solves": 96
+      },
+      "PCA2": {
+        "updates": 0.11282500000001328,
+        "evaluation": 0.3735920000000011,
+        "solves": 96
+      },
+      "PCA4": {
+        "updates": 0.11291499999999338,
+        "evaluation": 0.36772700000000075,
+        "solves": 96
+      },
+      "Joint2": {
+        "updates": 0.11152300000000892,
+        "evaluation": 0.36596000000000084,
+        "solves": 96
+      },
+      "LeeLS2": {
+        "updates": 0.11143799999999365,
+        "evaluation": 0.3700329999999996,
+        "solves": 96
+      },
+      "OracleBasis": {
+        "updates": 0.11169000000000195,
+        "evaluation": 0.3630799999999998,
+        "solves": 96
+      },
+      "OraclePlant": {
+        "updates": 0.0020130000000004866,
+        "evaluation": 0.34327400000000213,
+        "solves": 96
+      }
+    }
+  },
+  {
+    "suite": 310101,
+    "budget": 100,
+    "arms": {
+      "Independent": {
+        "updates": 0.0541739999999864,
+        "evaluation": 0.35683099999999435,
+        "solves": 96
+      },
+      "ModelBank": {
+        "updates": 0.05236599999996461,
+        "evaluation": 0.35410700000000706,
+        "solves": 96
+      },
+      "Prior": {
+        "updates": 0.05163599999998425,
+        "evaluation": 0.3566299999999938,
+        "solves": 96
+      },
+      "EmpiricalBayes": {
+        "updates": 0.050869999999991755,
+        "evaluation": 0.3564779999999974,
+        "solves": 96
+      },
+      "Pooled": {
+        "updates": 0.05106700000002373,
+        "evaluation": 0.3511299999999977,
+        "solves": 96
+      },
+      "BaseOnly": {
+        "updates": 0.001931999999970735,
+        "evaluation": 0.34174600000000144,
+        "solves": 96
+      },
+      "PCA1": {
+        "updates": 0.1180129999999977,
+        "evaluation": 0.3636210000000002,
+        "solves": 96
+      },
+      "PCA2": {
+        "updates": 0.11409199999999764,
+        "evaluation": 0.3634360000000072,
+        "solves": 96
+      },
+      "PCA4": {
+        "updates": 0.11465700000003043,
+        "evaluation": 0.36448500000000017,
+        "solves": 96
+      },
+      "Joint2": {
+        "updates": 0.11301000000003114,
+        "evaluation": 0.37249400000000144,
+        "solves": 96
+      },
+      "LeeLS2": {
+        "updates": 0.11278700000000175,
+        "evaluation": 0.36751999999999274,
+        "solves": 96
+      },
+      "OracleBasis": {
+        "updates": 0.11291899999999178,
+        "evaluation": 0.3670010000000028,
+        "solves": 96
+      },
+      "OraclePlant": {
+        "updates": 0.0019760000000044187,
+        "evaluation": 0.3397389999999909,
+        "solves": 96
+      }
+    }
+  },
+  {
+    "suite": 310101,
+    "budget": 200,
+    "arms": {
+      "Independent": {
+        "updates": 0.05436899999999589,
+        "evaluation": 0.35919799999999746,
+        "solves": 96
+      },
+      "ModelBank": {
+        "updates": 0.05275099999999888,
+        "evaluation": 0.35629800000001666,
+        "solves": 96
+      },
+      "Prior": {
+        "updates": 0.051888000000014145,
+        "evaluation": 0.35685500000000303,
+        "solves": 96
+      },
+      "EmpiricalBayes": {
+        "updates": 0.05115200000000186,
+        "evaluation": 0.35543499999999817,
+        "solves": 96
+      },
+      "Pooled": {
+        "updates": 0.05145999999997919,
+        "evaluation": 0.3535300000000028,
+        "solves": 96
+      },
+      "BaseOnly": {
+        "updates": 0.0019449999999547884,
+        "evaluation": 0.3452379999999966,
+        "solves": 96
+      },
+      "PCA1": {
+        "updates": 0.11775299999998268,
+        "evaluation": 0.3704730000000076,
+        "solves": 96
+      },
+      "PCA2": {
+        "updates": 0.1145159999999823,
+        "evaluation": 0.36702899999999516,
+        "solves": 96
+      },
+      "PCA4": {
+        "updates": 0.11527399999999055,
+        "evaluation": 0.3682119999999891,
+        "solves": 96
+      },
+      "Joint2": {
+        "updates": 0.11409900000004569,
+        "evaluation": 0.369267000000006,
+        "solves": 96
+      },
+      "LeeLS2": {
+        "updates": 0.11351900000001436,
+        "evaluation": 0.36928199999999833,
+        "solves": 96
+      },
+      "OracleBasis": {
+        "updates": 0.1134089999999599,
+        "evaluation": 0.3666129999999974,
+        "solves": 96
+      },
+      "OraclePlant": {
+        "updates": 0.0019269999999984577,
+        "evaluation": 0.3406929999999857,
+        "solves": 96
+      }
+    }
+  },
+  {
+    "suite": 310102,
+    "budget": 50,
+    "arms": {
+      "Independent": {
+        "updates": 0.05892300000002493,
+        "evaluation": 0.37410400000000266,
+        "solves": 96
+      },
+      "ModelBank": {
+        "updates": 0.05629800000000884,
+        "evaluation": 0.36793100000000933,
+        "solves": 96
+      },
+      "Prior": {
+        "updates": 0.05552899999998573,
+        "evaluation": 0.378409000000012,
+        "solves": 96
+      },
+      "EmpiricalBayes": {
+        "updates": 0.05494299999999441,
+        "evaluation": 0.37664299999999784,
+        "solves": 96
+      },
+      "Pooled": {
+        "updates": 0.05531000000002351,
+        "evaluation": 0.3717500000000058,
+        "solves": 96
+      },
+      "BaseOnly": {
+        "updates": 0.0020530000000249515,
+        "evaluation": 0.3607489999999913,
+        "solves": 96
+      },
+      "PCA1": {
+        "updates": 0.12669199999999847,
+        "evaluation": 0.3850140000000053,
+        "solves": 96
+      },
+      "PCA2": {
+        "updates": 0.1228900000000408,
+        "evaluation": 0.3906169999999989,
+        "solves": 96
+      },
+      "PCA4": {
+        "updates": 0.12349700000001818,
+        "evaluation": 0.3875250000000179,
+        "solves": 96
+      },
+      "Joint2": {
+        "updates": 0.12191899999999123,
+        "evaluation": 0.38695000000000235,
+        "solves": 96
+      },
+      "LeeLS2": {
+        "updates": 0.12283599999997818,
+        "evaluation": 0.3858620000000137,
+        "solves": 96
+      },
+      "OracleBasis": {
+        "updates": 0.12208999999993253,
+        "evaluation": 0.38170499999998597,
+        "solves": 96
+      },
+      "OraclePlant": {
+        "updates": 0.0021089999999936992,
+        "evaluation": 0.35235500000000286,
+        "solves": 96
+      }
+    }
+  },
+  {
+    "suite": 310102,
+    "budget": 100,
+    "arms": {
+      "Independent": {
+        "updates": 0.05731899999998902,
+        "evaluation": 0.36853099999998307,
+        "solves": 96
+      },
+      "ModelBank": {
+        "updates": 0.05423200000005224,
+        "evaluation": 0.3641870000000047,
+        "solves": 96
+      },
+      "Prior": {
+        "updates": 0.05397599999996672,
+        "evaluation": 0.36564999999998093,
+        "solves": 96
+      },
+      "EmpiricalBayes": {
+        "updates": 0.05271899999993224,
+        "evaluation": 0.36798000000001707,
+        "solves": 96
+      },
+      "Pooled": {
+        "updates": 0.05306300000010111,
+        "evaluation": 0.364008000000009,
+        "solves": 96
+      },
+      "BaseOnly": {
+        "updates": 0.001996000000030307,
+        "evaluation": 0.351572000000008,
+        "solves": 96
+      },
+      "PCA1": {
+        "updates": 0.12131399999996617,
+        "evaluation": 0.37675600000001097,
+        "solves": 96
+      },
+      "PCA2": {
+        "updates": 0.11771400000002785,
+        "evaluation": 0.3758589999999984,
+        "solves": 96
+      },
+      "PCA4": {
+        "updates": 0.11833699999996483,
+        "evaluation": 0.3730820000000179,
+        "solves": 96
+      },
+      "Joint2": {
+        "updates": 0.1169469999999393,
+        "evaluation": 0.38858699999997626,
+        "solves": 96
+      },
+      "LeeLS2": {
+        "updates": 0.11668700000006638,
+        "evaluation": 0.37937899999998237,
+        "solves": 96
+      },
+      "OracleBasis": {
+        "updates": 0.1174719999999887,
+        "evaluation": 0.3726649999999907,
+        "solves": 96
+      },
+      "OraclePlant": {
+        "updates": 0.0020639999999794156,
+        "evaluation": 0.35058699999999376,
+        "solves": 96
+      }
+    }
+  },
+  {
+    "suite": 310102,
+    "budget": 200,
+    "arms": {
+      "Independent": {
+        "updates": 0.05488099999994489,
+        "evaluation": 0.35870000000003444,
+        "solves": 96
+      },
+      "ModelBank": {
+        "updates": 0.05299499999995305,
+        "evaluation": 0.3573699999999924,
+        "solves": 96
+      },
+      "Prior": {
+        "updates": 0.05213300000007237,
+        "evaluation": 0.36150600000001987,
+        "solves": 96
+      },
+      "EmpiricalBayes": {
+        "updates": 0.051444000000000045,
+        "evaluation": 0.3613190000000088,
+        "solves": 96
+      },
+      "Pooled": {
+        "updates": 0.051620999999961725,
+        "evaluation": 0.35386400000001217,
+        "solves": 96
+      },
+      "BaseOnly": {
+        "updates": 0.0019940000001241742,
+        "evaluation": 0.3459419999999902,
+        "solves": 96
+      },
+      "PCA1": {
+        "updates": 0.1184089999999749,
+        "evaluation": 0.36828700000002,
+        "solves": 96
+      },
+      "PCA2": {
+        "updates": 0.11487199999998055,
+        "evaluation": 0.37343500000003615,
+        "solves": 96
+      },
+      "PCA4": {
+        "updates": 0.1149869999999531,
+        "evaluation": 0.3703439999999958,
+        "solves": 96
+      },
+      "Joint2": {
+        "updates": 0.11404099999977291,
+        "evaluation": 0.3685759999999867,
+        "solves": 96
+      },
+      "LeeLS2": {
+        "updates": 0.11411600000001698,
+        "evaluation": 0.3717010000000194,
+        "solves": 96
+      },
+      "OracleBasis": {
+        "updates": 0.1135110000000239,
+        "evaluation": 0.3689189999999769,
+        "solves": 96
+      },
+      "OraclePlant": {
+        "updates": 0.001999999999945601,
+        "evaluation": 0.342203000000012,
+        "solves": 96
+      }
+    }
+  },
+  {
+    "suite": 310103,
+    "budget": 50,
+    "arms": {
+      "Independent": {
+        "updates": 0.06030100000014471,
+        "evaluation": 0.3851940000000127,
+        "solves": 96
+      },
+      "ModelBank": {
+        "updates": 0.05757200000014251,
+        "evaluation": 0.3819989999999791,
+        "solves": 96
+      },
+      "Prior": {
+        "updates": 0.05584199999994155,
+        "evaluation": 0.3855190000000164,
+        "solves": 96
+      },
+      "EmpiricalBayes": {
+        "updates": 0.05515100000001638,
+        "evaluation": 0.38645699999999295,
+        "solves": 96
+      },
+      "Pooled": {
+        "updates": 0.05527100000001184,
+        "evaluation": 0.3838020000000171,
+        "solves": 96
+      },
+      "BaseOnly": {
+        "updates": 0.002090999999985854,
+        "evaluation": 0.38634699999999356,
+        "solves": 96
+      },
+      "PCA1": {
+        "updates": 0.1283340000001516,
+        "evaluation": 0.4051900000000188,
+        "solves": 96
+      },
+      "PCA2": {
+        "updates": 0.12391999999996983,
+        "evaluation": 0.39893200000000917,
+        "solves": 96
+      },
+      "PCA4": {
+        "updates": 0.12351299999991738,
+        "evaluation": 0.3923969999999741,
+        "solves": 96
+      },
+      "Joint2": {
+        "updates": 0.12220999999989601,
+        "evaluation": 0.397755999999994,
+        "solves": 96
+      },
+      "LeeLS2": {
+        "updates": 0.12145399999992179,
+        "evaluation": 0.4006959999999893,
+        "solves": 96
+      },
+      "OracleBasis": {
+        "updates": 0.12231199999993692,
+        "evaluation": 0.4081470000000067,
+        "solves": 96
+      },
+      "OraclePlant": {
+        "updates": 0.0021179999999958454,
+        "evaluation": 0.37290500000003846,
+        "solves": 96
+      }
+    }
+  },
+  {
+    "suite": 310103,
+    "budget": 100,
+    "arms": {
+      "Independent": {
+        "updates": 0.059421999999919706,
+        "evaluation": 0.38227100000003844,
+        "solves": 96
+      },
+      "ModelBank": {
+        "updates": 0.056821999999911554,
+        "evaluation": 0.3760560000000055,
+        "solves": 96
+      },
+      "Prior": {
+        "updates": 0.055286000000009494,
+        "evaluation": 0.3786919999999867,
+        "solves": 96
+      },
+      "EmpiricalBayes": {
+        "updates": 0.05500700000000336,
+        "evaluation": 0.3795709999999701,
+        "solves": 96
+      },
+      "Pooled": {
+        "updates": 0.05560500000008517,
+        "evaluation": 0.37717200000002293,
+        "solves": 96
+      },
+      "BaseOnly": {
+        "updates": 0.002053999999873213,
+        "evaluation": 0.36910700000000674,
+        "solves": 96
+      },
+      "PCA1": {
+        "updates": 0.1284720000000732,
+        "evaluation": 0.38980299999999346,
+        "solves": 96
+      },
+      "PCA2": {
+        "updates": 0.12386999999996107,
+        "evaluation": 0.3972519999999804,
+        "solves": 96
+      },
+      "PCA4": {
+        "updates": 0.12388299999992824,
+        "evaluation": 0.4063839999999814,
+        "solves": 96
+      },
+      "Joint2": {
+        "updates": 0.1222299999999521,
+        "evaluation": 0.3913169999999937,
+        "solves": 96
+      },
+      "LeeLS2": {
+        "updates": 0.12173799999992951,
+        "evaluation": 0.3891610000000014,
+        "solves": 96
+      },
+      "OracleBasis": {
+        "updates": 0.12085900000003136,
+        "evaluation": 0.3866119999999995,
+        "solves": 96
+      },
+      "OraclePlant": {
+        "updates": 0.0021129999999303095,
+        "evaluation": 0.36715199999996884,
+        "solves": 96
+      }
+    }
+  },
+  {
+    "suite": 310103,
+    "budget": 200,
+    "arms": {
+      "Independent": {
+        "updates": 0.05723899999998139,
+        "evaluation": 0.3668039999999948,
+        "solves": 96
+      },
+      "ModelBank": {
+        "updates": 0.05513099999999582,
+        "evaluation": 0.36442699999998496,
+        "solves": 96
+      },
+      "Prior": {
+        "updates": 0.054121999999992454,
+        "evaluation": 0.3647889999999947,
+        "solves": 96
+      },
+      "EmpiricalBayes": {
+        "updates": 0.05326600000002202,
+        "evaluation": 0.3667889999999616,
+        "solves": 96
+      },
+      "Pooled": {
+        "updates": 0.0531800000000473,
+        "evaluation": 0.3653900000000121,
+        "solves": 96
+      },
+      "BaseOnly": {
+        "updates": 0.0020179999998717335,
+        "evaluation": 0.35337600000000435,
+        "solves": 96
+      },
+      "PCA1": {
+        "updates": 0.12349199999998461,
+        "evaluation": 0.37692100000000295,
+        "solves": 96
+      },
+      "PCA2": {
+        "updates": 0.1194509999998985,
+        "evaluation": 0.3730899999999906,
+        "solves": 96
+      },
+      "PCA4": {
+        "updates": 0.11938199999995192,
+        "evaluation": 0.3758279999999985,
+        "solves": 96
+      },
+      "Joint2": {
+        "updates": 0.11771199999998316,
+        "evaluation": 0.3767370000000625,
+        "solves": 96
+      },
+      "LeeLS2": {
+        "updates": 0.1184779999998753,
+        "evaluation": 0.38070099999997353,
+        "solves": 96
+      },
+      "OracleBasis": {
+        "updates": 0.11770100000008199,
+        "evaluation": 0.3805099999999939,
+        "solves": 96
+      },
+      "OraclePlant": {
+        "updates": 0.002052000000105636,
+        "evaluation": 0.34882399999999336,
+        "solves": 96
+      }
+    }
+  },
+  {
+    "suite": 310104,
+    "budget": 50,
+    "arms": {
+      "Independent": {
+        "updates": 0.054991000000057966,
+        "evaluation": 0.3608589999999978,
+        "solves": 96
+      },
+      "ModelBank": {
+        "updates": 0.05289999999993711,
+        "evaluation": 0.3585700000000571,
+        "solves": 96
+      },
+      "Prior": {
+        "updates": 0.05199000000000353,
+        "evaluation": 0.3635940000000417,
+        "solves": 96
+      },
+      "EmpiricalBayes": {
+        "updates": 0.051353999999939504,
+        "evaluation": 0.36439599999998507,
+        "solves": 96
+      },
+      "Pooled": {
+        "updates": 0.05153800000004338,
+        "evaluation": 0.35958700000000476,
+        "solves": 96
+      },
+      "BaseOnly": {
+        "updates": 0.001960999999887747,
+        "evaluation": 0.34883399999998943,
+        "solves": 96
+      },
+      "PCA1": {
+        "updates": 0.11817299999994901,
+        "evaluation": 0.3729289999999921,
+        "solves": 96
+      },
+      "PCA2": {
+        "updates": 0.1150610000000114,
+        "evaluation": 0.3734900000000039,
+        "solves": 96
+      },
+      "PCA4": {
+        "updates": 0.11508700000005234,
+        "evaluation": 0.37126999999999555,
+        "solves": 96
+      },
+      "Joint2": {
+        "updates": 0.11375000000002444,
+        "evaluation": 0.3703580000000031,
+        "solves": 96
+      },
+      "LeeLS2": {
+        "updates": 0.1135139999999879,
+        "evaluation": 0.3719099999999784,
+        "solves": 96
+      },
+      "OracleBasis": {
+        "updates": 0.11365399999996129,
+        "evaluation": 0.3712430000000424,
+        "solves": 96
+      },
+      "OraclePlant": {
+        "updates": 0.0019759999999493516,
+        "evaluation": 0.3508370000000127,
+        "solves": 96
+      }
+    }
+  },
+  {
+    "suite": 310104,
+    "budget": 100,
+    "arms": {
+      "Independent": {
+        "updates": 0.05622699999987901,
+        "evaluation": 0.36386400000001373,
+        "solves": 96
+      },
+      "ModelBank": {
+        "updates": 0.05405999999975819,
+        "evaluation": 0.3632460000000748,
+        "solves": 96
+      },
+      "Prior": {
+        "updates": 0.05260099999980383,
+        "evaluation": 0.36679799999998863,
+        "solves": 96
+      },
+      "EmpiricalBayes": {
+        "updates": 0.05216899999989977,
+        "evaluation": 0.36326699999997913,
+        "solves": 96
+      },
+      "Pooled": {
+        "updates": 0.05238200000016491,
+        "evaluation": 0.35554299999995465,
+        "solves": 96
+      },
+      "BaseOnly": {
+        "updates": 0.001971999999817342,
+        "evaluation": 0.3465140000000986,
+        "solves": 96
+      },
+      "PCA1": {
+        "updates": 0.12222100000001035,
+        "evaluation": 0.3762779999999708,
+        "solves": 96
+      },
+      "PCA2": {
+        "updates": 0.11727199999991456,
+        "evaluation": 0.3728389999999422,
+        "solves": 96
+      },
+      "PCA4": {
+        "updates": 0.11724199999996898,
+        "evaluation": 0.3713449999999767,
+        "solves": 96
+      },
+      "Joint2": {
+        "updates": 0.1154469999997687,
+        "evaluation": 0.3669519999999977,
+        "solves": 96
+      },
+      "LeeLS2": {
+        "updates": 0.11601600000031453,
+        "evaluation": 0.3693050000000184,
+        "solves": 96
+      },
+      "OracleBasis": {
+        "updates": 0.11551999999972651,
+        "evaluation": 0.37152100000002264,
+        "solves": 96
+      },
+      "OraclePlant": {
+        "updates": 0.001997999999744593,
+        "evaluation": 0.34279699999999735,
+        "solves": 96
+      }
+    }
+  },
+  {
+    "suite": 310104,
+    "budget": 200,
+    "arms": {
+      "Independent": {
+        "updates": 0.054984999999931006,
+        "evaluation": 0.36011199999998666,
+        "solves": 96
+      },
+      "ModelBank": {
+        "updates": 0.05299199999986115,
+        "evaluation": 0.3521530000000581,
+        "solves": 96
+      },
+      "Prior": {
+        "updates": 0.05180900000021893,
+        "evaluation": 0.3558869999999956,
+        "solves": 96
+      },
+      "EmpiricalBayes": {
+        "updates": 0.05137399999996717,
+        "evaluation": 0.3530310000000014,
+        "solves": 96
+      },
+      "Pooled": {
+        "updates": 0.051580999999785604,
+        "evaluation": 0.34721800000001224,
+        "solves": 96
+      },
+      "BaseOnly": {
+        "updates": 0.0019689999997893892,
+        "evaluation": 0.34110800000003394,
+        "solves": 96
+      },
+      "PCA1": {
+        "updates": 0.11816499999986263,
+        "evaluation": 0.36472700000003044,
+        "solves": 96
+      },
+      "PCA2": {
+        "updates": 0.11469700000010619,
+        "evaluation": 0.3668129999999792,
+        "solves": 96
+      },
+      "PCA4": {
+        "updates": 0.11554899999990198,
+        "evaluation": 0.367940999999945,
+        "solves": 96
+      },
+      "Joint2": {
+        "updates": 0.11376699999978257,
+        "evaluation": 0.3614430000000084,
+        "solves": 96
+      },
+      "LeeLS2": {
+        "updates": 0.1140390000001048,
+        "evaluation": 0.3631649999999951,
+        "solves": 96
+      },
+      "OracleBasis": {
+        "updates": 0.11442800000006059,
+        "evaluation": 0.36340199999997935,
+        "solves": 96
+      },
+      "OraclePlant": {
+        "updates": 0.001998999999841544,
+        "evaluation": 0.3423039999999702,
+        "solves": 96
+      }
+    }
+  }
+]

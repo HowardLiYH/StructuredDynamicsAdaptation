@@ -1,0 +1,2 @@
+completed suite 310101
+{"rows": 1248, "cpu_seconds": 6.384241, "max_relative_bellman_residual": 8.279448434896029e-16, "tracemalloc_peak_bytes": 27096375, "all_outcomes_retained": true, "failures": 0}

@@ -1,0 +1,50 @@
+[
+  {
+    "path": "results/C2/20261201T184452Z_dependency_install.log",
+    "original_sha256": "c7f107f1be60dd3197f58aa0a9978af6e58e657f2a442aaa57fbdfa5414ec134",
+    "public_sha256": "64282f8348465943846c47b9d19efaaff8ef1d89ed74e77262150c32ae1c8f92",
+    "change": "machine-specific home prefix redacted; no numerical fields changed"
+  },
+  {
+    "path": "results/C2/20261201T184822Z_fixtures.log",
+    "original_sha256": "2b37f3599e8ced7ac97d3c1747229ef50bcf2ca1b8b3a8961ef403763fb42ec3",
+    "public_sha256": "36bb1b0ae055757971081d97c67970fd4e3b3caba86ba133702341e41e66c1a2",
+    "change": "machine-specific home prefix redacted; no numerical fields changed"
+  },
+  {
+    "path": "results/C2/20261201T185301Z_verify_inventory_probe.log",
+    "original_sha256": "e46c5f2e760af9c157d3aa8309ec740e28ef85cbb75f744900e69b276ce34290",
+    "public_sha256": "af1def7b00abb510faec1ef2dc320411d094efaf25ff2e0a0d133bfcbcc358ef",
+    "change": "machine-specific home prefix redacted; no numerical fields changed"
+  },
+  {
+    "path": "results/C2/20261201T190231Z_verify_results.log",
+    "original_sha256": "1e6740fca9be50d8275bd63fde0e6464299567d0392cc48734b71410752d9767",
+    "public_sha256": "3c398a31d570da1b9d8c94c29080f80c9ce4ca3235f0196885890c4e97568032",
+    "change": "machine-specific home prefix redacted; no numerical fields changed"
+  },
+  {
+    "path": "results/C2/20261201T191048Z_report_write.log",
+    "original_sha256": "d4bbc62b055d51f1e9f9f2fae7edb8c43c8a325b936a3ad2b5467cfc1b4cb34a",
+    "public_sha256": "8ab556fde93642e7b0dc879d348621314dcf991d1b6776a240e4fee9eae18ff4",
+    "change": "machine-specific home prefix redacted; no numerical fields changed"
+  },
+  {
+    "path": "results/C2/inventory_allocation_probe.json",
+    "original_sha256": "4aef79ea3128e1ef67d43c5e7e008f078860e06e8951532279e79f15335c89b4",
+    "public_sha256": "8b6592b9c153edfaf42a3ecb004ab1b014eb95810e7b230b82419ad368bbec6b",
+    "change": "machine-specific home prefix redacted; no numerical fields changed"
+  },
+  {
+    "path": "results/C2/linear_verified/allocation_top.json",
+    "original_sha256": "749e8b6784aca26178e860df93a1286041322091cd5aed95895d3e0ebd4d6374",
+    "public_sha256": "e17b64f24d78da4db9c9102c3c766b412810a16525cd5da0c1640f7c9bd4e384",
+    "change": "machine-specific home prefix redacted; no numerical fields changed"
+  },
+  {
+    "path": "results/C2/profile_allocation_audit/allocation_top.json",
+    "original_sha256": "f80ee1e2e79858b2560576698b8c793f4af05df4b5f4cea8175c75f3d63ff9ea",
+    "public_sha256": "95ceb83b83b37158d95288432cd2eec52d00cfa322dfd98330bc59346ca9b71e",
+    "change": "machine-specific home prefix redacted; no numerical fields changed"
+  }
+]
